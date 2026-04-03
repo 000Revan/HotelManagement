@@ -1,0 +1,103 @@
+/* 基本重置样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 背景颜色及布局 */
+#FrontLayout {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header 样式 */
+.el-header.header {
+    width: 100%;
+    background-color: white;
+    color: black;
+    height: 60px !important; /* 覆盖 Element UI 默认高度 */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* 顶部左侧部分样式 */
+.header-left {
+    width: 20%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.header-left h1 {
+    font-size: 18px;
+}
+
+/* 顶部中间部分样式 */
+.header-center {
+    width: 70%;
+    padding: 0 20px;
+}
+
+.a-href {
+    color: black;
+    text-decoration: none;
+}
+
+
+/* 使整个菜单项可点击 */
+.menu-item-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    color: black;
+}
+
+/* 右侧部分样式 */
+.header-right {
+    width: 20%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Main 内容区域样式 - 适配 el-main */
+.el-main.main {
+    background-color: #e7e8e9;
+    /*width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
+    padding: 20px;
+    place-items: center;*/
+
+}
+
+/* Footer 样式 - 适配 el-footer */
+.el-footer.footer {
+    background-color: white;
+    color: black;
+    height: 50px !important; /* 覆盖 Element UI 默认高度 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+}

@@ -1,0 +1,98 @@
+/*页面样式*/
+
+/*顶部居中*/
+.top-header{
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+
+/*头部栏样式*/
+.el-header{
+    background-color: white;
+    border-bottom: black;
+    font-weight: bold;
+    font-size: 14px;
+    color: #4c5a73;
+}
+
+/*顶部设置按钮*/
+.el-icon-setting{
+    color: black;
+    margin-right: 5px;
+}
+
+/*顶部头像*/
+.head-portrait{
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+}
+
+/*左侧边栏*/
+.m-aside{
+    width: 270px;
+    background-color: #39465C;
+    overflow: hidden;
+    min-height: 100vh;
+}
+
+/* 右侧背景颜色*/
+.right-container{
+    background-color: #EFF3F6;
+    height: 100vh;
+}
+
+/*侧边栏上面logo*/
+.m-sysName{
+    height: 60.5px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    border-bottom: 1px solid #4c5a73;
+}
+
+/*侧边栏文字*/
+.m-nameText{
+    color: #e4e7e6;
+    margin-left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*侧边栏背景颜色*/
+.el-menu{
+    background-color: #39465C;
+    border-right: none !important;
+}
+
+/*侧边栏标题字体颜色*/
+.el-submenu__title{
+    color: white;
+}
+
+/*侧边栏展开选项背景,字体颜色*/
+.el-menu-item{
+    background-color: #39465C;
+    color: white;
+}
+
+/*侧边栏展开选项[选中]背景字体颜色*/
+.el-menu-item.is-active{
+    background-color: rgba(92,113,147,0.24) ;
+    color: aqua;
+}
+
+/*侧边栏[悬浮]背景颜色*/
+.el-menu-item:hover,.el-submenu__title:hover{
+    background: rgba(92,113,147,0.24);
+}
+
+/*侧边栏展开选项[悬浮]背景颜色*/
+.el-menu-item.is-active:hover{
+    background: rgba(92,113,147,0.24);
+}
+
+
+

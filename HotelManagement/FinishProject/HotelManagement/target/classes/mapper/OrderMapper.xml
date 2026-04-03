@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.hotelmanagement.dao.OrderDao">
+
+    <select id="getAll" resultType="com.example.hotelmanagement.entity.Order">
+        select `orders`.* from `orders`
+    </select>
+
+
+
+    <select id="findBySearch" resultType="com.example.hotelmanagement.entity.Order">
+        select
+        `orders`.*,
+        `user`.`userName` as orderUser,
+        `roomtype`.`typeName` as orderType,
+        `room`.`roomNumber` as orderRoom
+        from `orders`
+        left join `user` on `orders`.`userId`=`user`.id
+        left join `roomtype` on `orders`.`typeId`=`roomtype`.typeId
+        left join `room` on `orders`.`roomId`=`room`.roomId
+
+        where 1 = 1
+        <if test="search != null and search.typeId != null and search.typeId != ''">
+            and `orders`.`typeId` like concat ('%', #{search.typeId}, '%')
+        </if>
+
+    </select>
+
+    <select id="findBySearch2" resultType="com.example.hotelmanagement.entity.Order">
+        select
+        `orders`.*,
+        `user`.`userName` as orderUser,
+        `roomtype`.`typeName` as orderType,
+        `room`.`roomNumber` as orderRoom
+        from `orders`
+        left join `user` on `orders`.`userId`=`user`.id
+        left join `roomtype` on `orders`.`typeId`=`roomtype`.typeId
+        left join `room` on `orders`.`roomId`=`room`.roomId
+
+        where `orders`.`userId` = #{userId}
+        <if test="search != null and search.typeId != null and search.typeId != ''">
+            and `orders`.`typeId` like concat ('%', #{search.typeId}, '%')
+        </if>
+
+    </select>
+</mapper>

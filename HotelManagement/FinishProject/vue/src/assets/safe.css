@@ -1,0 +1,67 @@
+
+.content {
+    padding: 20px;
+    background: #f5f7fa;
+    height: 600px;
+}
+
+.card-container {
+    border-radius: 8px;
+    border: 1px solid #ebeef5;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.05);
+}
+
+.header-container {
+    border-bottom: 1px solid #e6ebf5;
+    padding: 15px 20px;
+}
+
+.title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #409EFF;
+    display: flex;
+    align-items: center;
+}
+
+.title i {
+    margin-right: 10px;
+}
+
+.info-container {
+    margin: 20px 0;
+    padding: 0 10px;
+}
+
+.descriptions-container {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.button-container {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.dialog-form {
+    padding: 0 20px;
+}
+
+.dialog-footer {
+    text-align: center;
+}
+
+::v-deep .desc-label {
+    width: 120px;
+    font-weight: 600;
+    color: #606266;
+    background: #f8f9fa !important;
+}
+
+.el-tag {
+    font-size: 14px;
+    padding: 0 10px;
+    height: 32px;
+    line-height: 32px;
+}

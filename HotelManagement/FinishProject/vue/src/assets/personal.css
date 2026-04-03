@@ -1,0 +1,27 @@
+/* personal-box 样式 */
+.personal-box {
+    border: 1px solid #ccc;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    width: 60%; /* 容器占页面宽度的三分之二 */
+    height: 90%; /* 矩形高度修改为500px */
+    background-color: white; /* 背景 */
+    /*border-radius: 10px; !* 圆角边框 *!*/
+    margin: 30px 0px;
+    display: flex;
+    flex-direction: row;
+}
+
+.el-menu{
+    width: 60%;
+    overflow: hidden;
+}
+
+
+.menu {
+    width: 100%;
+}
+
+.el-aside {
+    background-color: #f4f4f4;
+    padding: 20px;
+}

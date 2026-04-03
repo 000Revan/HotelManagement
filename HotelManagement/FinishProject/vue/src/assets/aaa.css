@@ -1,0 +1,75 @@
+
+    /* 基本重置样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* section 样式 */
+.section {
+    border: 1px solid #ccc;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    width: 60%; /* 容器占页面宽度的三分之二 */
+    height: auto; /* 矩形高度修改为500px */
+    background-color: white; /* 背景 */
+    border-radius: 10px; /* 圆角边框 */
+    margin: 20px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.section-in-title{
+    margin: 10px 45px;
+    color: #2c2b2b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.section-in{
+    border-top:1px solid #8c939d;
+    width: 100%;
+    padding: 30px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap; /*可以让子元素在一行空间不足时自动换行，确保布局更加灵活*/
+}
+
+/* 单个房型卡片样式 */
+.room-card {
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 房型图片样式 */
+.room-card img {
+    width: 100%;
+    height: auto;
+}
+
+/* 房型信息区域样式 */
+.room-info {
+    padding: 15px;
+}
+
+/* 房型名称样式 */
+.room-info h3 {
+    margin-bottom: 10px;
+}
+
+/* 房型价格样式 */
+.room-info p.price {
+    color: #dc3545;
+    margin-bottom: 5px;
+}
+
+/* 房型规格样式 */
+.room-info p.spec {
+    margin-bottom: 5px;
+}
+

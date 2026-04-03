@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.hotelmanagement.dao.RoomDao">
+
+    <select id="getAll" resultType="com.example.hotelmanagement.entity.Room">
+        select `room`.* from `room`
+    </select>
+
+
+    <select id="findAvailableRoomByTypeId" resultType="com.example.hotelmanagement.entity.Room">
+        SELECT roomId
+        FROM room
+        WHERE typeId = #{typeId} AND status = '空闲'
+        ORDER BY roomId ASC
+    </select>
+
+    <select id="findBySearch" resultType="com.example.hotelmanagement.entity.Room">
+        select `room`.*,`roomtype`.`typeName` as typeName from `room`
+        left join `roomtype` on `room`.`typeId`=`roomtype`.typeId
+
+        where 1 = 1
+        <if test="search != null and search.roomNumber != null and search.roomNumber != ''">
+            and `room`.`roomNumber` like concat ('%', #{search.roomNumber}, '%')
+        </if>
+
+    </select>
+</mapper>
